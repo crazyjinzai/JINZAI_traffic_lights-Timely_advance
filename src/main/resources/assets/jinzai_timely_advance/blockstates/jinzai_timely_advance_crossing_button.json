@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "jinzai_timely_advance:block/crossing_button"
+    },
+    "facing=east": {
+      "model": "jinzai_timely_advance:block/crossing_button",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "jinzai_timely_advance:block/crossing_button",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "jinzai_timely_advance:block/crossing_button",
+      "y": 270
+    }
+  }
+}

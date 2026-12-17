@@ -1,0 +1,206 @@
+{
+  "credit": "红黄同亮：红灯格与黄灯格同时画出来，贴图分别沿用红灯、黄灯原贴图，未新画贴图；灯位位置与原模型一致",
+  "ambientocclusion": false,
+  "textures": {
+    "lens1": "jinzai_timely_advance:block/signal_plate_left_red",
+    "lens2": "jinzai_timely_advance:block/signal_plate_right_red",
+    "particle": "jinzai_timely_advance:block/signal_plate_left_red",
+    "lens1_y": "jinzai_timely_advance:block/signal_plate_left_yellow",
+    "lens2_y": "jinzai_timely_advance:block/signal_plate_right_yellow"
+  },
+  "elements": [
+    {
+      "from": [
+        11,
+        13,
+        28.95
+      ],
+      "to": [
+        17,
+        19,
+        29.05
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens1"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens1"
+        }
+      }
+    },
+    {
+      "from": [
+        -1,
+        13,
+        28.95
+      ],
+      "to": [
+        5,
+        19,
+        29.05
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens2"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens2"
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        5,
+        28.95
+      ],
+      "to": [
+        17,
+        11,
+        29.05
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens1_y"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens1_y"
+        }
+      }
+    },
+    {
+      "from": [
+        -1,
+        5,
+        28.95
+      ],
+      "to": [
+        5,
+        11,
+        29.05
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens2_y"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens2_y"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "credit": "灯面位置照用户给的 r15 纽约灯壳；贴图原样搬，未作改动",
+  "ambientocclusion": false,
+  "textures": {
+    "lens": "jinzai_timely_advance:block/signal_plate_newyork_green_flash",
+    "particle": "jinzai_timely_advance:block/signal_plate_newyork_green_flash"
+  },
+  "elements": [
+    {
+      "from": [
+        5.2,
+        2.25,
+        20.95
+      ],
+      "to": [
+        11.8,
+        14.25,
+        21.05
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3.5,
+            0.75,
+            6.25,
+            5.75
+          ],
+          "texture": "#lens"
+        },
+        "south": {
+          "uv": [
+            3.5,
+            0.75,
+            6.25,
+            5.75
+          ],
+          "texture": "#lens"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    }
+  }
+}

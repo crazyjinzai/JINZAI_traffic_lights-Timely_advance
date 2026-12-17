@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "jinzai_timely_advance:block/signal_controller"
+    },
+    "facing=east": {
+      "model": "jinzai_timely_advance:block/signal_controller",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "jinzai_timely_advance:block/signal_controller",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "jinzai_timely_advance:block/signal_controller",
+      "y": 270
+    }
+  }
+}

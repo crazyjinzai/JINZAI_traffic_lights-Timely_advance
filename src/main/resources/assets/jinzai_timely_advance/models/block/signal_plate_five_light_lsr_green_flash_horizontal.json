@@ -1,0 +1,173 @@
+{
+  "credit": "双组合 / 五灯式灯位照用户上传的 c22 / h38 模型量取，只加灯面图案，不带灯壳；Z 轴 28.95，贴图复用现有箭头与圆盘贴图",
+  "ambientocclusion": false,
+  "textures": {
+    "lens1": "jinzai_timely_advance:block/signal_plate_left_green_flash",
+    "lens2": "jinzai_timely_advance:block/signal_plate_straight_green_flash",
+    "lens3": "jinzai_timely_advance:block/signal_plate_right_green_flash",
+    "particle": "jinzai_timely_advance:block/signal_plate_left_green_flash"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        5,
+        28.95
+      ],
+      "to": [
+        11,
+        11,
+        29.05
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens1"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens1"
+        }
+      }
+    },
+    {
+      "from": [
+        -4,
+        5,
+        28.95
+      ],
+      "to": [
+        2,
+        11,
+        29.05
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens2"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens2"
+        }
+      }
+    },
+    {
+      "from": [
+        -13,
+        5,
+        28.95
+      ],
+      "to": [
+        -7,
+        11,
+        29.05
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens3"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#lens3"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    }
+  }
+}

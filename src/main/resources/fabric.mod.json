@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "jinzai_timely_advance",
+  "version": "${version}",
+  "name": "JINZAI_timely_advance",
+  "description": "JINZAI Traffic Lights: Timely Advance is an addon for JINZAI Traffic Lights. It adds custom indicator lights and a set of controllers for configurable traffic lights.",
+  "authors": [
+    "CrazyJINZAI"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "cn.blockforge.generated.mtrd74f.TrafficLightMod"
+    ],
+    "client": [
+      "cn.blockforge.generated.mtrd74f.TrafficLightClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "jinzai_traffic_lights": "*"
+  }
+}

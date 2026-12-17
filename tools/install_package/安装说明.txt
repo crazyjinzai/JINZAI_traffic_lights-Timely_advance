@@ -1,0 +1,42 @@
+津仔的交通灯：与时俱进  —  安装说明
+（Minecraft 1.20.1 + Fabric 加载器）
+
+这个压缩包里有两样东西：
+  1. JINZAI_timely_advance-Fabric-1.20.1-1.0.0-beta-r32.jar   模组本体
+  2. fabric-api-0.92.13+1.20.1.jar                             前置模组 Fabric API
+
+为什么需要 Fabric API：
+  这个模组用到了 Fabric API 提供的联网同步、创造模式物品栏、方块实体和渲染等基础功能。
+  只放模组本体的话，游戏会报“需要 fabric-api 的任意版本，但没有安装它”，进不去。
+  这不是 Fabric 加载器没装，而是少了一个叫 Fabric API 的前置模组。
+
+特别注意：文件名末尾多了 .disabled 就等于没装
+  Fabric 加载器只认 *.jar 结尾的文件。如果 mods 文件夹里是
+      fabric-api-0.92.13+1.20.1.jar.disabled
+  加载器会直接跳过它，于是照样报“没有安装 fabric-api”，哪怕文件明明在里面。
+  解决办法：右键那个文件 -> 重命名 -> 把末尾的 .disabled 删掉。
+  在启动器（HMCL）的“模组管理”列表里，被禁用的模组也会这样处理，勾选启用即可。
+
+安装步骤：
+  1. 先把 mods 文件夹里旧版的 JINZAI_timely_advance-....jar 删掉（不要两个版本同时放）；
+  2. 把上面两个 jar 一起复制进 mods 文件夹；
+  3. 检查这两个文件名的末尾没有 .disabled；
+  4. 启动游戏。
+
+mods 文件夹在哪：
+  - 启动器开了“版本隔离”（游戏目录里有 versions\1.20.1-Fabric-2\ 这种结构）时：
+      .minecraft\versions\1.20.1-Fabric-2\mods
+  - 没开版本隔离时：
+      .minecraft\mods
+  - 最省事的办法：在启动器里找到这个 1.20.1 的 Fabric 版本，右键选“打开文件夹”，
+    进去看有没有 mods 文件夹。现在游戏能读到本模组的那个文件夹，就是放对的地方。
+  - 注意：两个 jar 必须放在同一个 mods 文件夹里。
+
+怎么确认装好了：
+  游戏主界面 -> 模组（Mods）-> 列表里应该同时看到
+  “Fabric API”和“津仔的交通灯：与时俱进”。
+
+附：mods 文件夹里其他被禁用的模组（例如 JINZAI_Trafficlights 交通灯本体、
+architectury、iris、sodium）如果也想用，同样要一起去掉 .disabled 才会生效。
+
+Fabric API 由 FabricMC 团队制作，Apache-2.0 许可，文件未作任何修改。

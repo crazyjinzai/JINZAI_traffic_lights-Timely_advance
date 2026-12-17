@@ -1,0 +1,7 @@
+{
+  "credit": "按用户要求去掉读秒灯位的灯罩（j1 的外壳、框条与安装杆），方块本身不画任何东西（同原版屏障的做法：只有 particle），两位数字由 CountdownPlateRenderer 按灯现在亮的颜色现画。",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "jinzai_timely_advance:block/signal_plate_countdown"
+  }
+}

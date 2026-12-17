@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "jinzai_timely_advance:item/signal_wand"
+  }
+}
